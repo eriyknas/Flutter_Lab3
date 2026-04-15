@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_lab3/styled_text.dart';
+const startAlignment = Alignment.topCenter;
+const endAlignment = Alignment.bottomCenter;
 class GradientContainer extends StatelessWidget {
   const GradientContainer({super.key});
   @override
@@ -11,18 +14,12 @@ class GradientContainer extends StatelessWidget {
             Colors.blue,
             Colors.red,
           ],
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
+          begin: startAlignment,
+          end: endAlignment,
         ),
       ),
       child: Center(
-        child: Text(
-          "Hello world!",
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 32,
-          ),
-        ),
+        // child: StyledText("Hello world!"),
       ),
     );
   }
